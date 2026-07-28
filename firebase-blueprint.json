@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "Order": {
+      "title": "Order",
+      "description": "Ordre de recharge de jeux vidéo (Free Fire, PUBG, etc.)",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "gameId": { "type": "string" },
+        "playerId": { "type": "string" },
+        "playerZoneId": { "type": "string" },
+        "packId": { "type": "string" },
+        "packName": { "type": "string" },
+        "priceFcfa": { "type": "number" },
+        "paymentMethod": { "type": "string" },
+        "paymentPhone": { "type": "string" },
+        "transactionReference": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["gameId", "playerId", "packId", "priceFcfa", "paymentMethod", "paymentPhone", "status"]
+    }
+  },
+  "firestore": {
+    "/orders/{orderId}": {
+      "schema": "Order",
+      "description": "Collection des commandes de recharge"
+    }
+  }
+}

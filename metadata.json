@@ -1,0 +1,6 @@
+{
+  "name": "Recharge",
+  "description": "Game diamond top-up store with Orange & MTN Mobile Money payment options, WhatsApp support routing, and Google Drive receipt storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
